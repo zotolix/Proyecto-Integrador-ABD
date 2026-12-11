@@ -38,11 +38,28 @@ proyecto-integrador-abd/
 │   ├── 03_simulacro_restauracion.ipynb
 │   └── 04_pruebas_permisos.ipynb
 └── 06_entrega_final/
-    └── seccion_5_restauracion_respaldos.md
+    ├── reporte-final.pdf
+    └── seccion_5_restauracion_respaldos.md   (borrador fuente de la sección 5)
 ```
 
 ## Integrantes
-- Pendiente de completar con los nombres del equipo.
+
+| Nombre | Matrícula | Responsabilidad |
+|---|---|---|
+| Daniel Peña Zoto | [Matrícula] | [Responsabilidad] |
+| Axel Yebra del Moral | [Matrícula] | [Responsabilidad] |
+| Juan Alejandro García García | [Matrícula] | [Responsabilidad] |
+| Irving Antonio López Hernández | [Matrícula] | [Responsabilidad] |
+| Angel Uziel Garcia Saldaña | [Matrícula] | [Responsabilidad] |
+
+**Docente:** Max William Millan Martinez  
+**Fecha de entrega:** 11/12/2026
+
+## Enlaces
+
+- Repositorio: https://github.com/zotolix/Proyecto-Integrador-ABD
+- Entrega en .ZIP: https://github.com/zotolix/Proyecto-Integrador-ABD/archive/refs/heads/main.zip
+- Respaldo `AdventureWorks2014.bak` (si excede 100 MB y no está en el repo): [URL]
 
 ## Requisitos
 - Microsoft SQL Server y permisos para restaurar bases de datos.
@@ -66,7 +83,8 @@ proyecto-integrador-abd/
 - La rutina de respaldos está en `04_respaldos_recuperacion/01_rutina_respaldos.sql`.
 - El simulacro de restauración está en `05_notebooks/03_simulacro_restauracion.ipynb`.
 - La sección redactada de restauración y respaldos está en `06_entrega_final/seccion_5_restauracion_respaldos.md`.
-- El respaldo `AdventureWorks2014.bak`, la imagen `adventureworks2008_schema.gif` y el PDF consolidado `reporte-final.pdf` todavía deben incorporarse cuando estén disponibles en el repositorio.
+- El esquema de tablas está en `01_restauracion/adventureworks2008_schema.gif` y el reporte consolidado en `06_entrega_final/reporte-final.pdf`.
+- El respaldo `AdventureWorks2014.bak` va en `01_restauracion/` (por Git LFS) o se enlaza arriba si excede 100 MB.
 
 ## Subir el respaldo con Git LFS
 
