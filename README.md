@@ -44,13 +44,13 @@ proyecto-integrador-abd/
 
 ## Integrantes
 
-| Nombre | Matrícula | Responsabilidad |
-|---|---|---|
-| Daniel Peña Zoto | [Matrícula] | [Responsabilidad] |
-| Axel Yebra del Moral | [Matrícula] | [Responsabilidad] |
-| Juan Alejandro García García | [Matrícula] | [Responsabilidad] |
-| Irving Antonio López Hernández | [Matrícula] | [Responsabilidad] |
-| Angel Uziel Garcia Saldaña | [Matrícula] | [Responsabilidad] |
+| Nombre 
+|---
+| Daniel Peña Zoto 
+| Axel Yebra del Moral 
+| Juan Alejandro García García 
+| Irving Antonio López Hernández 
+| Angel Uziel Garcia Saldaña 
 
 **Docente:** Max William Millan Martinez  
 **Fecha de entrega:** 11/12/2026
@@ -59,7 +59,7 @@ proyecto-integrador-abd/
 
 - Repositorio: https://github.com/zotolix/Proyecto-Integrador-ABD
 - Entrega en .ZIP: https://github.com/zotolix/Proyecto-Integrador-ABD/archive/refs/heads/main.zip
-- Respaldo `AdventureWorks2014.bak` (si excede 100 MB y no está en el repo): [URL]
+- Respaldo `AdventureWorks2014.bak` 
 
 ## Requisitos
 - Microsoft SQL Server y permisos para restaurar bases de datos.
